@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>78th Cycle Rally – Subhash Chandra Bose Jayanthi</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Language Switch -->
+  <div class="lang-switch">
+    <button onclick="setLang('en')">English</button>
+    <button onclick="setLang('te')">తెలుగు</button>
+  </div>
+
+  <!-- ================= ENGLISH ================= -->
+  <div id="en" class="lang active">
+    <header>
+      <h1>🚴‍♂️ 78th Cycle Rally & Paadha Yatra</h1>
+      <h2>On the Occasion of Shri Subhash Chandra Bose Jayanthi</h2>
+    </header>
+
+    <section class="poster">
+      <img src="poster.jpeg" alt="Cycle Rally Poster" />
+    </section>
+
+    <section class="details">
+      <p><strong>📅 Date:</strong> Sunday, 25 January 2026</p>
+      <p><strong>⏰ Time:</strong> 7:30 AM – 9:00 AM</p>
+      <p><strong>📍 Location:</strong> Near Old Alwal ZPHS School, Hyderabad</p>
+      <p><strong>🚶‍♂️ Events:</strong> Cycle Rally & Paadha Yatra</p>
+    </section>
+
+    <!-- ENGLISH FORM -->
+   <section class="cta">
+        <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSfY2sPDgLD7CfAgkCjoC8CqOWjf2XGfYJpXhZKYr0JfDqvlEw/viewform"
+            target="_blank"
+            class="btn">
+            Participate Now
+        </a>
+    </section>
+
+
+  </div>
+
+  <!-- ================= TELUGU ================= -->
+  <div id="te" class="lang telugu">
+    <header>
+      <h1>🚴‍♂️ 78వ సైకిల్ ర్యాలీ & పాదయాత్ర</h1>
+      <h2>శ్రీ సుభాష్ చంద్రబోస్ జయంతి సందర్భంగా</h2>
+    </header>
+
+    <section class="poster">
+      <img src="poster.jpeg" alt="సైకిల్ ర్యాలీ పోస్టర్" />
+    </section>
+
+    <section class="details">
+      <p><strong>📅 తేదీ:</strong> ఆదివారం, 25 జనవరి 2026</p>
+      <p><strong>⏰ సమయం:</strong> ఉదయం 7:30 – 9:00 వరకు</p>
+      <p><strong>📍 స్థలం:</strong> పాత ఆల్వాల్ ZPHS స్కూల్ సమీపంలో</p>
+      <p><strong>🚶‍♀️ కార్యక్రమాలు:</strong> సైకిల్ ర్యాలీ & పాదయాత్ర</p>
+    </section>
+
+    <!-- TELUGU FORM -->
+    <section class="cta">
+        <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSfY2sPDgLD7CfAgkCjoC8CqOWjf2XGfYJpXhZKYr0JfDqvlEw/viewform"
+            target="_blank"
+            class="btn">
+            పాల్గొనండి
+        </a>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>🌱 పర్యావరణ సంరక్షణ గతివిధి</p>
+    <p>Contact: 8143744761 | 9849566551</p>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('.lang').forEach(el =>
+        el.classList.remove('active')
+      );
+      document.getElementById(lang).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
